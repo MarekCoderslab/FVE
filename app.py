@@ -103,7 +103,7 @@ for _, row in fve.iterrows():
         fill=True,
         fill_color="red",
         fill_opacity=0.8,
-        popup=str(row["Název"])
+        popup=str(row["WSI"])
     ).add_to(m)
 
 
