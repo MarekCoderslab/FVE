@@ -83,7 +83,7 @@ for _, row in rglb10.iterrows():
         fill=True,
         fill_color="blue",
         fill_opacity=0.8,
-        popup="RGLB10"
+        popup=str(row["WSI"])
     ).add_to(m)
 
 
@@ -103,7 +103,7 @@ for _, row in fve.iterrows():
         fill=True,
         fill_color="red",
         fill_opacity=0.8,
-        popup=str(row["WSI"])
+        popup=str(row["Název"])
     ).add_to(m)
 
 
